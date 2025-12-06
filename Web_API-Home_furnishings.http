@@ -1,0 +1,6 @@
+@Web_API_Home_furnishings_HostAddress = http://localhost:5289
+
+GET {{Web_API_Home_furnishings_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
